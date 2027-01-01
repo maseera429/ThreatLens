@@ -4,7 +4,7 @@ ThreatLens is a cybersecurity web application designed to analyze URLs and ident
 
 It integrates the VirusTotal API to check URL reputation and provides users with scan results, account management, and scan history.
 
-## 🚀 Features
+## Features
 
 - User Registration and Login
 - Secure Password Hashing
@@ -16,7 +16,7 @@ It integrates the VirusTotal API to check URL reputation and provides users with
 - Profile Photo Upload and Delete
 - PDF Security Scan Reports
 
-## 🛠️ Technologies Used
+## Technologies Used
 
 ### Frontend
 - React.js
@@ -40,7 +40,7 @@ It integrates the VirusTotal API to check URL reputation and provides users with
 - Visual Studio Code
 - npm
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 ThreatLens/
